@@ -170,11 +170,27 @@ jobs:
           const forbiddenPluginKeys = Object.keys(plugin).filter(key => !allowedPluginKeys.includes(key));
           if (forbiddenPluginKeys.length > 0) throw new Error(`plugin.json keys outside the metadata allowlist: ${forbiddenPluginKeys.join(', ')}`);
 
-          const expectedSkillFiles = ['vault-readiness', 'walletwall-authority', 'walletwall-evidence', 'walletwall-evidence-audit']
-            .map(skill => `skills/${skill}/SKILL.md`)
-            .sort();
-          if (JSON.stringify(under('skills/')) !== JSON.stringify(expectedSkillFiles)) {
-            throw new Error(`skills must be exactly ${expectedSkillFiles.join(', ')}; found ${under('skills/').join(', ')}`);
+          const skillNames = ['vault-readiness', 'walletwall-authority', 'walletwall-evidence', 'walletwall-evidence-audit'];
+          const expectedSkillFiles = skillNames.map(skill => `skills/${skill}/SKILL.md`).sort();
+          // Besides its SKILL.md, a skill may carry only reference data: flat .json or .md copies of the resources the
+          // server serves, in skills/<skill>/references/, each named by that skill's SKILL.md. The canonical source
+          // generates them from its resource table and its tests pin them to the served bytes; the origin job requires
+          // exactly that output. No scripts, assets or other folders; file modes are checked above.
+          const referenceFile = new RegExp(`^skills/(${skillNames.join('|')})/references/[a-z0-9][a-z0-9-]*\\.(?:json|md)$`);
+          const referenceFiles = under('skills/').filter(path => referenceFile.test(path));
+          const otherSkillFiles = under('skills/').filter(path => !referenceFile.test(path));
+          if (JSON.stringify(otherSkillFiles) !== JSON.stringify(expectedSkillFiles)) {
+            throw new Error(`skills must be exactly ${expectedSkillFiles.join(', ')} plus references/*.json or *.md data; found ${otherSkillFiles.join(', ')}`);
+          }
+          for (const file of referenceFiles) {
+            const skill = referenceFile.exec(file)[1];
+            const name = file.slice(file.lastIndexOf('/') + 1);
+            if (!fs.readFileSync(`skills/${skill}/SKILL.md`, 'utf8').includes(`references/${name}`)) {
+              throw new Error(`skills/${skill}/SKILL.md does not name ${file}`);
+            }
+            if (name.endsWith('.json')) {
+              try { JSON.parse(fs.readFileSync(file, 'utf8')); } catch { throw new Error(`${file} is not valid JSON`); }
+            }
           }
           // Skills are instructions only: none may pre-approve tools for the model.
           for (const file of expectedSkillFiles) {
