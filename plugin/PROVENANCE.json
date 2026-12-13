@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "sourceRepository": "Wallet-Wall/walletwall-copilot",
-  "sourceCommit": "0e372193e2e595815535ef28ab39482591c767f6",
+  "sourceCommit": "c465aa7f16c8d330063cbe8b5ea4001ae806add2",
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
@@ -895,8 +895,8 @@
     },
     {
       "path": "server/walletwall-mcp.mjs",
-      "bytes": 150647,
-      "sha512": "1f251d707ac51a0c8f30de69dc2519e8720b714b3f92651f49eb25d3415fb10874f02ca468cecf651d7036ddbbd564b530df17a29f6879667c9cdb96ea41fa9b"
+      "bytes": 158067,
+      "sha512": "2c491bc5bb1838f612f826a2d4aa1deda9f8e3642edfc5084d6eb6c4eefb7a3d1e4306bc0e06846d4fd99af9872bb7f571dea3c94e68eb9bf9537b9811788211"
     },
     {
       "path": "skills/vault-readiness/SKILL.md",
