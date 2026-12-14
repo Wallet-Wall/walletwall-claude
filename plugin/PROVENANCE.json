@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1",
   "sourceRepository": "Wallet-Wall/walletwall-copilot",
-  "sourceCommit": "1ec8b10c93aa351094e8a8ae19623f0fd709ab24",
+  "sourceCommit": "aa83d66d9ef89642cb15744ca543438e34f434b1",
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
       "bytes": 1029,
-      "sha512": "4f4ad55035e3c95f670bf1078701afb012cc8b1a5643dedf977aac43dd511739ad61c0c17c4bc17b6db7a5dbdde7934d3311926591f67cd40879e73359068e9c"
+      "sha512": "f098af0dc7b296390a0df75af0c67276efa7e0a5c6388dc8e3b76d3faa86ec1e768fc2c98eb62af473c85a12977999e40d7095fa6aae199bd1e5115f16193603"
     },
     {
       "path": ".gitattributes",
