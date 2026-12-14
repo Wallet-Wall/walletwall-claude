@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "sourceRepository": "Wallet-Wall/walletwall-copilot",
-  "sourceCommit": "af620e5b89c5717136dea41249aba61a6c402d32",
+  "sourceCommit": "1ec8b10c93aa351094e8a8ae19623f0fd709ab24",
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
@@ -895,13 +895,13 @@
     },
     {
       "path": "server/walletwall-mcp.mjs",
-      "bytes": 158067,
-      "sha512": "2c491bc5bb1838f612f826a2d4aa1deda9f8e3642edfc5084d6eb6c4eefb7a3d1e4306bc0e06846d4fd99af9872bb7f571dea3c94e68eb9bf9537b9811788211"
+      "bytes": 158262,
+      "sha512": "080004e06262b3904838f2a86548d0732d26dc53a218f0a89442f0569db889f820d50ee628f0b530bc99ba76680449b5008dfb617c8028ddb77e30d92529ce0d"
     },
     {
       "path": "skills/vault-readiness/SKILL.md",
-      "bytes": 3399,
-      "sha512": "c7dbedb934cdac094ee249d573e4e37d89bc174f1003a489531beb5542bfc4e7a8274df77fb134618436ba2a75f7f0aea0b9be3b08f39589beaa0d34887bdb53"
+      "bytes": 3867,
+      "sha512": "64fa546d871ee669e57e29e5a6bac3e1e52fc28aa43f964080f650c3cb8ec40fce3d255838a5d06b630540fe17787f8a7cc82c8b0ec67e2e9f3be396a495baf5"
     },
     {
       "path": "skills/vault-readiness/references/examples-vault-readiness-established.json",
@@ -920,8 +920,8 @@
     },
     {
       "path": "skills/walletwall-authority/SKILL.md",
-      "bytes": 2773,
-      "sha512": "7cacd1dfbd50e0829b60922d9e7f9bd40aeb1e2fccf6e9fb1ca1bb83da6dc756e78b6cbf3760c4f0250a8b05bbad4364a1071274a2aaad8884492f08a7c66f2e"
+      "bytes": 3444,
+      "sha512": "1e1994a81c738d48cc9a895e706c2efe11d5d1106ef1ce544118a89ae76bd5178fcf0f76ec22cd9f522443729f4f240d6d426b727627a422bed89db540bfff1c"
     },
     {
       "path": "skills/walletwall-authority/references/policies-authority.json",
@@ -935,8 +935,8 @@
     },
     {
       "path": "skills/walletwall-evidence-audit/SKILL.md",
-      "bytes": 2874,
-      "sha512": "79518fa43d46302d96f81235167f6db99e385476a52beb2c6708a00b0231ebee306f5b45fc742803c5bd58ce311482718b496d1df6b8ef5ff05e2a78b91c3eed"
+      "bytes": 3561,
+      "sha512": "77f094633c61f8cd1bab1a13572f3490835ceee26d839153adfc9038aa03f547dab3edf1db6ec450d8b8b73fc58b8eed8eb175a4153b2c75096140f25da6e018"
     },
     {
       "path": "skills/walletwall-evidence-audit/references/schemas-claims.json",
@@ -945,8 +945,8 @@
     },
     {
       "path": "skills/walletwall-evidence/SKILL.md",
-      "bytes": 6901,
-      "sha512": "0e863f1937d9d41cbaea28d5ac96c71c5d05b12da9ca0f551c8e30fa8c5b4f9eeaf80e830ce14d971fa84ee8f3f6345664d265074b57a4149d5025a7f7e6b601"
+      "bytes": 7078,
+      "sha512": "f71e5ecb8facbafe32bd46dad9c4f93b22174671ac0cfa04c88b598741b3987d3e076c04bf6d7aca52ab723375083d01a70044374dd7b4b6f373d5f88d9a595b"
     },
     {
       "path": "skills/walletwall-evidence/references/examples-balance-established.json",
